@@ -1,0 +1,324 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* ===== DARK MODE STYLES ===== */
+.dark {
+  color-scheme: dark;
+}
+
+.dark body {
+  background-color: #111827;
+  color: #f3f4f6;
+}
+
+/* Cards et conteneurs */
+.dark .bg-white {
+  background-color: #1f2937 !important;
+}
+
+.dark .bg-gray-50 {
+  background-color: #111827 !important;
+}
+
+.dark .bg-gray-100 {
+  background-color: #1f2937 !important;
+}
+
+/* Bordures */
+.dark .border-gray-200 {
+  border-color: #374151 !important;
+}
+
+.dark .border-gray-300 {
+  border-color: #4b5563 !important;
+}
+
+/* Textes */
+.dark .text-gray-900 {
+  color: #f9fafb !important;
+}
+
+.dark .text-gray-800 {
+  color: #f3f4f6 !important;
+}
+
+.dark .text-gray-700 {
+  color: #e5e7eb !important;
+}
+
+.dark .text-gray-600 {
+  color: #d1d5db !important;
+}
+
+.dark .text-gray-500 {
+  color: #9ca3af !important;
+}
+
+.dark .text-gray-400 {
+  color: #6b7280 !important;
+}
+
+/* Inputs et formulaires */
+.dark input,
+.dark select,
+.dark textarea {
+  background-color: #374151 !important;
+  border-color: #4b5563 !important;
+  color: #f3f4f6 !important;
+}
+
+.dark input::placeholder,
+.dark textarea::placeholder {
+  color: #9ca3af !important;
+}
+
+.dark input:focus,
+.dark select:focus,
+.dark textarea:focus {
+  border-color: #3b82f6 !important;
+  outline: none;
+}
+
+/* Tables */
+.dark table {
+  background-color: #1f2937;
+}
+
+.dark thead {
+  background-color: #374151 !important;
+}
+
+.dark th {
+  background-color: #374151 !important;
+  color: #f3f4f6 !important;
+  border-color: #4b5563 !important;
+}
+
+.dark td {
+  background-color: #1f2937 !important;
+  color: #e5e7eb !important;
+  border-color: #374151 !important;
+}
+
+.dark tbody tr:hover {
+  background-color: #374151 !important;
+}
+
+.dark .bg-gray-50 th,
+.dark .bg-gray-50 td {
+  background-color: #273549 !important;
+}
+
+/* Hover states */
+.dark .hover\:bg-gray-50:hover {
+  background-color: #374151 !important;
+}
+
+.dark .hover\:bg-gray-100:hover {
+  background-color: #374151 !important;
+}
+
+/* Badges et alertes - garder leurs couleurs mais ajuster */
+.dark .bg-blue-50 {
+  background-color: #1e3a5f !important;
+}
+
+.dark .bg-green-50 {
+  background-color: #14532d !important;
+}
+
+.dark .bg-red-50 {
+  background-color: #450a0a !important;
+}
+
+.dark .bg-yellow-50 {
+  background-color: #422006 !important;
+}
+
+.dark .bg-orange-50 {
+  background-color: #431407 !important;
+}
+
+.dark .bg-purple-50 {
+  background-color: #2e1065 !important;
+}
+
+/* Shadows pour dark mode */
+.dark .shadow-sm,
+.dark .shadow,
+.dark .shadow-md,
+.dark .shadow-lg {
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.5), 0 1px 2px 0 rgba(0, 0, 0, 0.4) !important;
+}
+
+/* Scrollbar dark mode */
+.dark ::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.dark ::-webkit-scrollbar-track {
+  background: #1f2937;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #4b5563;
+  border-radius: 4px;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #6b7280;
+}
+
+/* Modal overlays */
+.dark .bg-black.bg-opacity-50 {
+  background-color: rgba(0, 0, 0, 0.7) !important;
+}
+
+/* Dividers */
+.dark .divide-gray-200 > * + * {
+  border-color: #374151 !important;
+}
+
+.dark hr,
+.dark .border-b {
+  border-color: #374151 !important;
+}
+
+/* Gradients dark mode */
+.dark .bg-gradient-to-r.from-blue-600 {
+  background: linear-gradient(to right, #1e40af, #1e3a8a) !important;
+}
+
+.dark .bg-gradient-to-br.from-blue-500 {
+  background: linear-gradient(to bottom right, #1d4ed8, #1e40af) !important;
+}
+
+/* Cards avec couleurs spécifiques */
+.dark .bg-blue-100 {
+  background-color: #1e3a5f !important;
+}
+
+.dark .bg-green-100 {
+  background-color: #14532d !important;
+}
+
+.dark .bg-red-100 {
+  background-color: #450a0a !important;
+}
+
+.dark .bg-yellow-100 {
+  background-color: #422006 !important;
+}
+
+.dark .bg-orange-100 {
+  background-color: #431407 !important;
+}
+
+.dark .bg-purple-100 {
+  background-color: #2e1065 !important;
+}
+
+.dark .bg-indigo-100 {
+  background-color: #1e1b4b !important;
+}
+
+/* Ring focus states */
+.dark .focus\:ring-blue-500:focus {
+  --tw-ring-color: #3b82f6 !important;
+}
+
+/* Border left colors - keep visible */
+.dark .border-l-blue-500 {
+  border-left-color: #3b82f6 !important;
+}
+
+.dark .border-l-green-500 {
+  border-left-color: #22c55e !important;
+}
+
+.dark .border-l-orange-500 {
+  border-left-color: #f97316 !important;
+}
+
+.dark .border-l-red-500 {
+  border-left-color: #ef4444 !important;
+}
+
+/* Specific component overrides */
+.dark .rounded-xl.shadow-sm.border {
+  background-color: #1f2937 !important;
+  border-color: #374151 !important;
+}
+
+/* Stats cards */
+.dark [class*="bg-"][class*="-600"] {
+  filter: brightness(0.9);
+}
+
+/* Dropdown menus */
+.dark .absolute.bg-white {
+  background-color: #1f2937 !important;
+  border-color: #374151 !important;
+}
+
+/* Tabs */
+.dark .border-b-2.border-blue-500 {
+  border-bottom-color: #3b82f6 !important;
+}
+
+.dark .border-b-2.border-green-500 {
+  border-bottom-color: #22c55e !important;
+}
+
+.dark .border-b-2.border-orange-500 {
+  border-bottom-color: #f97316 !important;
+}
+
+/* Links */
+.dark a:not([class*="bg-"]) {
+  color: #93c5fd;
+}
+
+.dark a:not([class*="bg-"]):hover {
+  color: #bfdbfe;
+}
+
+/* Calendar/Planning specific */
+.dark .bg-blue-50\/50,
+.dark .bg-green-50\/50,
+.dark .bg-purple-50\/50 {
+  background-color: rgba(30, 58, 95, 0.5) !important;
+}
+
+/* Empty states */
+.dark .text-gray-400 svg {
+  color: #6b7280 !important;
+}
+
+/* Progress bars background */
+.dark .bg-gray-200 {
+  background-color: #374151 !important;
+}
+
+/* Checkboxes */
+.dark input[type="checkbox"] {
+  background-color: #374151 !important;
+  border-color: #4b5563 !important;
+}
+
+.dark input[type="checkbox"]:checked {
+  background-color: #3b82f6 !important;
+  border-color: #3b82f6 !important;
+}
