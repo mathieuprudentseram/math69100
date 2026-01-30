@@ -25,7 +25,14 @@
       "Bash(npx react-scripts start:*)",
       "Bash(dir:*)",
       "Bash(npm ls:*)",
-      "Bash(del \"C:\\\\Users\\\\mathi\\\\seram-dashboard\\\\src\\\\PDFExtractionModule.jsx\")"
+      "Bash(del \"C:\\\\Users\\\\mathi\\\\seram-dashboard\\\\src\\\\PDFExtractionModule.jsx\")",
+      "Bash(ssh-keygen:*)",
+      "Bash(git reset:*)",
+      "Bash(git rm:*)",
+      "Bash(git add:*)",
+      "Bash(git commit --amend -m \"$\\(cat <<''EOF''\nInitial commit\n\nCo-Authored-By: Claude Opus 4.5 <noreply@anthropic.com>\nEOF\n\\)\")",
+      "Bash(git push:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\nUpdate local settings and Dashboard\n\nCo-Authored-By: Claude Opus 4.5 <noreply@anthropic.com>\nEOF\n\\)\")"
     ],
     "deny": [],
     "ask": []
